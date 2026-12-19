@@ -1,27 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-label="CPU scheduling Gantt chart preview">
-  <rect width="640" height="380" fill="#1e211c"/>
-  <rect x="36" y="34" width="568" height="312" rx="10" fill="#171916" stroke="#363a32" stroke-width="2"/>
-  <text x="72" y="88" font-family="monospace" font-size="14" fill="#f0f0e7">Gantt Chart — CPU Scheduling</text>
-  <rect x="72" y="118" width="110" height="58" rx="4" fill="#d3f88a"/>
-  <rect x="188" y="118" width="150" height="58" rx="4" fill="#4f613b"/>
-  <rect x="344" y="118" width="84" height="58" rx="4" fill="#89a85f"/>
-  <rect x="434" y="118" width="134" height="58" rx="4" fill="#2f352b" stroke="#4f613b"/>
-  <text x="127" y="152" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#171916">P1</text>
-  <text x="263" y="152" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#f0f0e7">P2</text>
-  <text x="386" y="152" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#171916">P3</text>
-  <text x="501" y="152" text-anchor="middle" font-family="monospace" font-size="15" font-weight="bold" fill="#d3f88a">P4</text>
-  <text x="72" y="200" font-family="monospace" font-size="12" fill="#a0a59a">0ms</text>
-  <text x="188" y="200" font-family="monospace" font-size="12" fill="#a0a59a">4ms</text>
-  <text x="344" y="200" font-family="monospace" font-size="12" fill="#a0a59a">10ms</text>
-  <text x="434" y="200" font-family="monospace" font-size="12" fill="#a0a59a">13ms</text>
-  <text x="546" y="200" font-family="monospace" font-size="12" fill="#a0a59a">18ms</text>
-  <rect x="72" y="232" width="150" height="72" rx="6" fill="#20231e" stroke="#363a32"/>
-  <text x="90" y="258" font-family="monospace" font-size="11" fill="#a0a59a">AVG WAITING</text>
-  <text x="90" y="286" font-family="monospace" font-size="22" fill="#d3f88a">4.2 ms</text>
-  <rect x="242" y="232" width="150" height="72" rx="6" fill="#20231e" stroke="#363a32"/>
-  <text x="260" y="258" font-family="monospace" font-size="11" fill="#a0a59a">TURNAROUND</text>
-  <text x="260" y="286" font-family="monospace" font-size="22" fill="#f0f0e7">8.7 ms</text>
-  <rect x="412" y="232" width="156" height="72" rx="6" fill="#20231e" stroke="#363a32"/>
-  <text x="430" y="258" font-family="monospace" font-size="11" fill="#a0a59a">ALGORITHMS</text>
-  <text x="430" y="286" font-family="monospace" font-size="22" fill="#f0f0e7">6 modes</text>
+  <rect width="640" height="380" fill="#181a17"/>
+  <rect x="40" y="36" width="560" height="308" rx="12" fill="#141513" stroke="rgba(239,240,234,0.08)" stroke-width="1.5"/>
+  <g stroke="rgba(239,240,234,0.06)" stroke-width="1">
+    <line x1="80" y1="88" x2="80" y2="212"/>
+    <line x1="184" y1="88" x2="184" y2="212"/>
+    <line x1="288" y1="88" x2="288" y2="212"/>
+    <line x1="392" y1="88" x2="392" y2="212"/>
+    <line x1="496" y1="88" x2="496" y2="212"/>
+    <line x1="560" y1="88" x2="560" y2="212"/>
+  </g>
+  <rect x="80" y="108" width="104" height="56" rx="6" fill="#b9df75"/>
+  <rect x="192" y="108" width="144" height="56" rx="6" fill="#2c3028" stroke="rgba(239,240,234,0.12)"/>
+  <rect x="344" y="108" width="84" height="56" rx="6" fill="#464c40"/>
+  <rect x="436" y="108" width="124" height="56" rx="6" fill="#232620" stroke="rgba(239,240,234,0.1)"/>
+  <text x="132" y="141" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#181f11">P1</text>
+  <text x="264" y="141" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#eff0ea">P2</text>
+  <text x="386" y="141" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#eff0ea">P3</text>
+  <text x="498" y="141" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="500" fill="#a8aea2">P4</text>
+  <text x="80" y="196" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#82897d">0 ms</text>
+  <text x="192" y="196" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#82897d">4 ms</text>
+  <text x="344" y="196" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#82897d">10 ms</text>
+  <text x="436" y="196" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#82897d">13 ms</text>
+  <text x="560" y="196" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#82897d">18 ms</text>
+  <rect x="80" y="232" width="148" height="72" rx="8" fill="#1c1e1a" stroke="rgba(239,240,234,0.08)"/>
+  <text x="96" y="256" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#82897d">Avg waiting</text>
+  <text x="96" y="286" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22" font-weight="500" fill="#eff0ea">4.2 ms</text>
+  <rect x="244" y="232" width="148" height="72" rx="8" fill="#1c1e1a" stroke="rgba(239,240,234,0.08)"/>
+  <text x="260" y="256" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#82897d">Turnaround</text>
+  <text x="260" y="286" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22" font-weight="500" fill="#eff0ea">8.7 ms</text>
+  <rect x="408" y="232" width="152" height="72" rx="8" fill="#1c1e1a" stroke="rgba(239,240,234,0.08)"/>
+  <text x="424" y="256" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#82897d">Algorithms</text>
+  <text x="424" y="286" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22" font-weight="500" fill="#b9df75">6</text>
 </svg>
