@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-label="Interactive linear algebra visualization preview">
+  <rect width="640" height="380" fill="#1e211c"/>
+  <rect x="36" y="34" width="568" height="312" rx="10" fill="#171916" stroke="#363a32" stroke-width="2"/>
+  <g stroke="#2a2f26" stroke-width="1">
+    <line x1="80" y1="80" x2="560" y2="80"/>
+    <line x1="80" y1="140" x2="560" y2="140"/>
+    <line x1="80" y1="200" x2="560" y2="200"/>
+    <line x1="80" y1="260" x2="560" y2="260"/>
+    <line x1="160" y1="60" x2="160" y2="300"/>
+    <line x1="280" y1="60" x2="280" y2="300"/>
+    <line x1="400" y1="60" x2="400" y2="300"/>
+    <line x1="520" y1="60" x2="520" y2="300"/>
+  </g>
+  <line x1="160" y1="260" x2="480" y2="260" stroke="#5e6557" stroke-width="2"/>
+  <line x1="160" y1="260" x2="160" y2="90" stroke="#5e6557" stroke-width="2"/>
+  <line x1="160" y1="260" x2="410" y2="120" stroke="#d3f88a" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="410" cy="120" r="8" fill="#d3f88a"/>
+  <line x1="160" y1="260" x2="310" y2="180" stroke="#a0a59a" stroke-width="3" stroke-dasharray="6 5"/>
+  <circle cx="310" cy="180" r="6" fill="#a0a59a"/>
+  <text x="108" y="324" font-family="monospace" font-size="14" fill="#a0a59a">[ 2  1 ]   [ x ]</text>
+  <text x="456" y="324" font-family="monospace" font-size="14" fill="#d3f88a">Markov / Networks</text>
+</svg>

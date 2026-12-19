@@ -1,27 +1,32 @@
 # Tsk — Developer Portfolio
 
-A simple, responsive portfolio for Julius Castillejo (Tskk-dev), featuring selected web development, tool development, and emulation projects.
+A simple, responsive portfolio website for Julius Castillejo (Tskk-dev), featuring an introduction, about section, skills list/progress bars/table, project gallery, filterable project cards, and a contact form.
 
 ## Preview
 
-Open `index.html` in a browser. No build or installation is required.
+Open `index.html` in a browser. No build step or installation is required.
 
-To use a local server, run `python -m http.server 8000` in this folder, then visit `http://localhost:8000`.
+To run a local server:
+
+```bash
+python -m http.server 8000
+```
+
+Then open `http://localhost:8000`.
 
 ## Files
 
-- `index.html` — portfolio content and contact links
-- `style.css` — responsive styles
-- `script.js` — project category filters
+- `index.html` — portfolio sections, gallery, projects, and contact form
+- `style.css` — clean, readable responsive styles (dark + light theme)
+- `script.js` — project filters, contact form validation/alert, and theme toggle
+- `assets/` — local SVG placeholders (replace `profile.svg` and the project SVGs with your own photo/screenshots whenever ready)
 - `favicon.svg` — site icon
 
 ## Host on GitHub Pages
 
-Upload these files to the root of the repository's `main` branch. Keep `.nojekyll` alongside `index.html`.
+Push these files to the root of the repository's `main` branch and keep `.nojekyll` next to `index.html`.
 
-In the repository, open **Settings → Pages**. Under **Build and deployment**, select **Deploy from a branch**, choose **main** and **/(root)**, then click **Save**.
-
-GitHub displays the published website address on that Pages settings screen after deployment completes. Use a public repository with GitHub Free; private repository hosting requires an eligible paid plan.
+In GitHub, open **Settings → Pages**. Under **Build and deployment**, pick **Deploy from a branch**, choose **main** and **/(root)**, then click **Save**.
 
 ## Contact
 
